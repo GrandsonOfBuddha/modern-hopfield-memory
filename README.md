@@ -3,11 +3,11 @@
 
 Final project for *Introduction to Neural and Cognitive Modelling* (2026). Author: Soham Chatterjee (2023101092).
 
-This repository compares three associative-memory models on the same memories and the same damaged cues:
+This repository tests the two modern associative-memory models, with the classical Hopfield network as a baseline, on the same memories and the same damaged cues:
 
 | Model | Recall rule | "Sharpness" dial |
 |---|---|---|
-| Classical Hopfield network (Hopfield 1982) | every memory pulls in proportion to its overlap | none (linear) |
+| Classical Hopfield network (Hopfield 1982), baseline | every memory pulls in proportion to its overlap | none (linear) |
 | Dense associative memory (Krotov & Hopfield 2016) | energy `-Σ F(ξ·σ)`, `F(x)=xⁿ` | power `n` |
 | Modern Hopfield network (Ramsauer et al. 2021) | `ξ_new = Xᵀ softmax(β X ξ)` (= attention) | inverse temperature `β` |
 
